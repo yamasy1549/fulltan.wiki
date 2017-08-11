@@ -1,0 +1,1 @@
+間違いを見つけたとき、追加してほしい機能があるときなどは <a href='//twitter.com/yamasy1549' className={styles.link}>@yamasy1549</a> までご連絡ください！
