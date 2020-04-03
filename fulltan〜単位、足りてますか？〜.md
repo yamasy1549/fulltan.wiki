@@ -4,10 +4,10 @@ https://yamasy.info/fulltan/
 めんどくさい単位計算をぴゃーっとやるためのツール for 明石高専本科生
 
 # 参考にした情報
-* [成績評価・単位認定等](http://www.akashi.ac.jp/life/evaluate)
+* [学生生活のてびき (2020)](https://www.akashi.ac.jp/wp-content/uploads/2020/03/20-3.pdf)
   * 自由選択科目を除く修得単位数が一般科目75単位以上、専門科目82単位以上を含め、合計で167単位以上
 * [シラバス](http://www.akashi.ac.jp/life/syllabus)
-  * H25〜H31 まで
+  * H25〜R2 まで
 * [平成28年度教育課程表 一般科目[PDF]](http://www.akashi.ac.jp/wp-content/uploads/2016/05/28kyouikukateihyou-g.pdf)
   * （自由選択科目は）標準修得科目数、標準修得単位数及び進級・卒業に必要な単位数には含まれない
 
